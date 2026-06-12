@@ -218,7 +218,6 @@ By completing this project, you will learn:
 
 💻 Aspiring AI Engineer
 
-🔗 GitHub: https://github.com/your-github-username
 
 ---
 
